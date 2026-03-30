@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "module": "esnext",
+    "strict": true,
+    "moduleResolution": "node",
+    "lib": ["es5", "es2015", "es2015.promise"],
+    "typeRoots": [
+      "./node_modules/nakama-project-template"
+    ]
+  },
+  "include": ["src/**/*.ts"]
+}

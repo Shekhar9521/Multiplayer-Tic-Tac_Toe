@@ -1,0 +1,48 @@
+/* Global resets and design tokens */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0c0d14;
+  --surface: #12141f;
+  --surface-2: #1a1d2e;
+  --border: rgba(255,255,255,0.06);
+  --text: #e8eaf6;
+  --text-muted: #7b7fa6;
+
+  --x-color: #818cf8;
+  --x-glow: rgba(129,140,248,0.4);
+  --o-color: #fb7185;
+  --o-glow: rgba(251,113,133,0.4);
+
+  --accent: #818cf8;
+  --accent-glow: rgba(129,140,248,0.25);
+
+  --radius: 16px;
+  --radius-sm: 8px;
+  --transition: 0.2s ease;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
